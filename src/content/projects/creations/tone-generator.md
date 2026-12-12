@@ -25,6 +25,6 @@ Some javascript and use of the [tone.js](https://tonejs.github.io/) library to c
 - Upload or listen to decode new tones into values
 
 #### Peru Pager Toneouts
-Here's a [link to listen to the toneouts that my local Fire/EMS department uses](/tones/?1=Peru+Fire+%26+EMS%2C726.8%2C584.8&2=County+All+Call%2C1251.9%2C510.5&3=ADK+Tech+Rescue%2C746.8%2C879&4=Keeseville+Fire+%26+EMS%2C600.9%2C634.5&5=Morrisonville+Fire%2C600.9%2C707.3&6=South+Plattsburgh+Fire%2C634.5%2C669.9&7=Ausable+Forks+FIre%2C634.5%2C788.5&8=Saranac+Fire+%26+EMS%2C634.5%2C600.9) on our pagers as an example.
+Here's a [link to listen to the toneouts that my local Fire/EMS department uses](https://webbinaro.dev/tones/?1=Peru+Fire+%26+EMS%2C601.1%2C788.2&2=County+All+Call%2C1251.9%2C510.5&3=ADK+Tech+Rescue%2C746.8%2C879&4=Keeseville+Fire+%26+EMS%2C600.9%2C634.5&5=Morrisonville+Fire%2C600.9%2C707.3&6=South+Plattsburgh+Fire%2C634.5%2C669.9&7=Ausable+Forks+FIre%2C634.5%2C788.5&8=Saranac+Fire+%26+EMS%2C634.5%2C600.9) on our pagers as an example.
 
 ![Super Simple Toneout Generator](/img/twotone.png)
